@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software in academic research, please cite it as below."
+type: software
+authors:
+  - family-names: "Jiang"
+    given-names: "Yourui"
+    alias: "hoshino924"
+title: "ATRI Multi-Attribute Recognition"
+version: "4.0.0"
+date-released: "2026-09-25"
+repository-code: "https://github.com/hoshino924/atri-Multi-Attribute-Recognition"
+url: "https://github.com/hoshino924/atri-Multi-Attribute-Recognition/releases/tag/v4.0.0"
